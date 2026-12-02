@@ -1,12 +1,12 @@
 # 🏛️#SriLanka 🇱🇰 Hansard 2020S `Dataset`
 
-![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--02_06:38:01-green)
+![LastUpdated](https://img.shields.io/badge/last_updated-2026--12--02_14:17:35-green)
 
 [https://github.com/nuuuwan/lk_hansard/tree/data_lk_hansard_2020s/data/lk_hansard_2020s](https://github.com/nuuuwan/lk_hansard/tree/data_lk_hansard_2020s/data/lk_hansard_2020s)
 
 A Hansard is the official verbatim record of parliamentary debates, preserving lawmakers’ words and decisions for history, law, and public accountability.
 
-- [**279** documents](https://github.com/nuuuwan/lk_hansard/tree/data_lk_hansard_2020s/data/lk_hansard_2020s) (**3.8 GB**), from **2023-11-17** to **2026-11-17**, scraped from [https://www.parliament.lk](https://www.parliament.lk)
+- [**280** documents](https://github.com/nuuuwan/lk_hansard/tree/data_lk_hansard_2020s/data/lk_hansard_2020s) (**3.8 GB**), from **2023-11-17** to **2026-11-18**, scraped from [https://www.parliament.lk](https://www.parliament.lk)
 
 - In **JSON**, **PDF**, **TXT** & **🤗 Hugging Face**
 
@@ -19,13 +19,13 @@ A Hansard is the official verbatim record of parliamentary debates, preserving l
 ```json
 {
     "doc_type": "lk_hansard_2020s",
-    "doc_id": "2026-11-17-2026-11-17",
-    "num": "2026-11-17",
-    "date_str": "2026-11-17",
-    "description": "Hansard of 2026-11-17",
+    "doc_id": "2026-11-18-2026-11-18",
+    "num": "2026-11-18",
+    "date_str": "2026-11-18",
+    "description": "Hansard of 2026-11-18",
     "url_metadata": "https://www.parliament.lk/en/business-of-parliament/hansards",
     "lang": "si-ta-en",
-    "url_pdf": "https://www.parliament.lk/uploads/businessdocs/english/24701_english_2026-11-17.pdf"
+    "url_pdf": "https://www.parliament.lk/uploads/businessdocs/english/24747_english_2026-11-18.pdf"
 }
 ```
 
@@ -40,6 +40,7 @@ A Hansard is the official verbatim record of parliamentary debates, preserving l
 
 ## 🆕 20 Latest documents
 
+- 2026-11-18 | `2026-11-18` | Hansard of 2026-11-18 | [data](https://github.com/nuuuwan/lk_hansard/tree/data_lk_hansard_2020s/data/lk_hansard_2020s/2020s/2026/2026-11-18-2026-11-18)
 - 2026-11-17 | `2026-11-17` | Hansard of 2026-11-17 | [data](https://github.com/nuuuwan/lk_hansard/tree/data_lk_hansard_2020s/data/lk_hansard_2020s/2020s/2026/2026-11-17-2026-11-17)
 - 2026-11-16 | `2026-11-16` | Hansard of 2026-11-16 | [data](https://github.com/nuuuwan/lk_hansard/tree/data_lk_hansard_2020s/data/lk_hansard_2020s/2020s/2026/2026-11-16-2026-11-16)
 - 2026-11-14 | `2026-11-14` | Hansard of 2026-11-14 | [data](https://github.com/nuuuwan/lk_hansard/tree/data_lk_hansard_2020s/data/lk_hansard_2020s/2020s/2026/2026-11-14-2026-11-14)
@@ -59,7 +60,6 @@ A Hansard is the official verbatim record of parliamentary debates, preserving l
 - 2026-10-06 | `2026-10-06` | Hansard of 2026-10-06 | [data](https://github.com/nuuuwan/lk_hansard/tree/data_lk_hansard_2020s/data/lk_hansard_2020s/2020s/2026/2026-10-06-2026-10-06)
 - 2026-09-25 | `2026-09-25` | Hansard of 2026-09-25 | [data](https://github.com/nuuuwan/lk_hansard/tree/data_lk_hansard_2020s/data/lk_hansard_2020s/2020s/2026/2026-09-25-2026-09-25)
 - 2026-09-24 | `2026-09-24` | Hansard of 2026-09-24 | [data](https://github.com/nuuuwan/lk_hansard/tree/data_lk_hansard_2020s/data/lk_hansard_2020s/2020s/2026/2026-09-24-2026-09-24)
-- 2026-09-23 | `2026-09-23` | Hansard of 2026-09-23 | [data](https://github.com/nuuuwan/lk_hansard/tree/data_lk_hansard_2020s/data/lk_hansard_2020s/2020s/2026/2026-09-23-2026-09-23)
 
 ---
 
