@@ -2,15 +2,15 @@
   "doc_class_label": "lk_hansard_2020s",
   "doc_class_emoji": "\ud83c\udfdb\ufe0f",
   "doc_class_description": "A Hansard is the official verbatim record of parliamentary debates, preserving lawmakers\u2019 words and decisions for history, law, and public accountability.",
-  "time_updated": "2026-12-08 06:21:09",
-  "n_docs": 281,
-  "n_docs_with_pdfs": 281,
-  "n_docs_with_text": 281,
+  "time_updated": "2026-12-08 14:10:07",
+  "n_docs": 282,
+  "n_docs_with_pdfs": 282,
+  "n_docs_with_text": 282,
   "n_docs_with_excel": 0,
   "n_docs_with_tabular": 0,
   "date_str_min": "2023-11-17",
-  "date_str_max": "2026-11-19",
-  "dataset_size": 3779042887,
+  "date_str_max": "2026-11-20",
+  "dataset_size": 3785477142,
   "url_source_list": [
     "https://www.parliament.lk"
   ],
@@ -21,12 +21,12 @@
   ],
   "latest_doc_d": {
     "doc_type": "lk_hansard_2020s",
-    "doc_id": "2026-11-19-2026-11-19",
-    "num": "2026-11-19",
-    "date_str": "2026-11-19",
-    "description": "Hansard of 2026-11-19",
+    "doc_id": "2026-11-20-2026-11-20",
+    "num": "2026-11-20",
+    "date_str": "2026-11-20",
+    "description": "Hansard of 2026-11-20",
     "url_metadata": "https://www.parliament.lk/en/business-of-parliament/hansards",
     "lang": "si-ta-en",
-    "url_pdf": "https://www.parliament.lk/uploads/businessdocs/english/24772_english_2026-11-19.pdf"
+    "url_pdf": "https://www.parliament.lk/uploads/businessdocs/english/24797_english_2026-11-20.pdf"
   }
 }
